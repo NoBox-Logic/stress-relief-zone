@@ -1,0 +1,17 @@
+# Requisitos del proyecto
+# Version de Python requerida: >=3.10, <3.13  (recomendado: 3.11)
+# (mediapipe todavia NO soporta Python 3.13, evita esa version)
+#
+# Instalacion:
+#   python3.11 -m venv venv
+#   source venv/bin/activate        # Linux/Mac
+#   venv\Scripts\activate           # Windows
+#   pip install -r requirements.txt
+#
+# Verificar version instalada:
+#   python --version
+
+numpy==2.1.3
+opencv-python==4.11.0.86
+mediapipe==0.10.35
+pygame==2.6.1
